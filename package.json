@@ -1,0 +1,34 @@
+{
+  "name": "crypto-scanner",
+  "version": "1.0.0",
+  "description": "اسکنر ارزهای دیجیتال با تحلیل SMC و RSI برای صرافی MEXC با ارسال نوتیفیکیشن به تلگرام",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "crypto",
+    "scanner",
+    "mexc",
+    "smc",
+    "rsi",
+    "telegram",
+    "trading",
+    "bos",
+    "choch",
+    "fvg"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stratchai/indicators": "^1.0.0",
+    "axios": "^1.18.1",
+    "dotenv": "^16.4.5",
+    "mexc": "^2.0.0",
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
